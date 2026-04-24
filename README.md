@@ -4,6 +4,32 @@ A simple Java application demonstrating a TCP client-server connection over sock
 
 ---
 
+## Requirements
+
+- **Java 25** (`java -version` to confirm)
+
+## Running the App
+
+Compile from the project root:
+
+```bash
+javac -d out src/Server/Server.java src/Server/ClientHandler.java src/Client/Client.java
+```
+
+Run the server (in one terminal):
+
+```bash
+java -cp out Server.Server
+```
+
+Run a client (in another terminal — open multiple for multi-client testing):
+
+```bash
+java -cp out Client.Client
+```
+
+---
+
 ## How It Works
 
 1. Start `Server.java` — it binds to port `1234` and waits.
